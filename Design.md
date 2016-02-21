@@ -9,7 +9,7 @@
   - I am / I want to ... paths
   - News
 - Secondary pages:
-  - About freenode (philosophy and policy?)
+  - About freenode (philosophy and (include privacy policy)policy and sponsors?)
   - Technical and Social FAQ
   - List of projects (from GMS)
   - Contribute
